@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoulVibe R&B Band Registration</title>
+</head>
+<body>
+
+<header>
+    <h1>SoulVibe R&B Band</h1>
+    <p>Feel the groove, join the rhythm, where smooth vocals meet soulful beats.</p>
+</header>
+
+<main>
+
+    <!-- Lists Section -->
+    <section>
+        <h2>Top 5 Songs in Our Setlist</h2>
+        <ol>
+            <li>Endless Groove</li>
+            <li>Midnight Serenade</li>
+            <li>Love in Slow Motion</li>
+            <li>City Lights & Soul</li>
+            <li>Heartstrings</li>
+        </ol>
+
+        <h3>Band Roles</h3>
+        <ul>
+            <li>Lead Vocals</li>
+            <li>Backup Vocals</li>
+            <li>Guitar</li>
+            <li>Bass</li>
+            <li>Drums</li>
+            <li>Keyboard
+                <ul>
+                    <li>Synth</li>
+                    <li>Electric Piano</li>
+                </ul>
+            </li>
+        </ul>
+    </section>
+
+    <!-- Table Section -->
+    <section>
+        <h2>Upcoming Performances</h2>
+        <table border="1">
+            <caption>SoulVibe Gig Schedule</caption>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Event</th>
+                    <th>Venue</th>
+                    <th>Highlight Song</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2025-09-10</td>
+                    <td>R&B Nights</td>
+                    <td>Luxe Lounge</td>
+                    <td>Love in Slow Motion</td>
+                </tr>
+                <tr>
+                    <td>2025-09-25</td>
+                    <td>City Groove Festival</td>
+                    <td>Downtown Stage</td>
+                    <td>Endless Groove</td>
+                </tr>
+                <tr>
+                    <td>2025-10-15</td>
+                    <td>Moonlight Sessions</td>
+                    <td>Harbor Café</td>
+                    <td>Midnight Serenade</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Media Section -->
+    <section>
+        <h2>Featured Media</h2>
+        <figure>
+            <img src="Singing on stage.jpg" alt="R&B band performing live on stage" 
+            width="400" 
+            height="300">
+            <figcaption>Live performance at the Downtown City Groove Festival.</figcaption>
+        </figure>
+
+        <figure>
+            <audio controls>
+                <source src="Love me in slow motion performance.mp3" type="audio/mpeg">
+                Your browser does not support audio playback.
+            </audio>
+            <figcaption>Exclusive preview of "Love in Slow Motion".</figcaption>
+        </figure>
+
+        <figure>
+            <video width="500" height="300" controls>
+                <source src="Band performance.mp4" type="video/mp4">
+                Your browser does not support videos.
+            </video>
+            <figcaption>Highlights from our "Endless Groove" live session.</figcaption>
+        </figure>
+    </section>
+
+    <!--Form Section -->
+    <section>
+        <h2>Join the SoulVibe Fan Club</h2>
+        <form action="location" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3" autocomplete="name"><br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="e.g. name@example.com" required autocomplete="email"><br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+254712345678" pattern="^\+254[0-9]{9}$" required><br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Music Preferences</legend>
+
+                <label>Favorite Role in a Band:</label><br>
+                <input type="radio" id="vocals" name="role" value="Vocals" required>
+                <label for="vocals">Vocals</label><br>
+
+                <input type="radio" id="guitar" name="role" value="Guitar">
+                <label for="guitar">Guitar</label><br>
+
+                <input type="radio" id="drums" name="role" value="Drums">
+                <label for="drums">Drums</label><br>
+
+                <input type="radio" id="keyboard" name="role" value="Keyboard">
+                <label for="keyboard">Keyboard</label><br><br>
+
+                <label>Preferred R&B Styles:</label><br>
+                <input type="checkbox" id="neo" name="style" value="Neo-Soul">
+                <label for="neo">Neo-Soul</label>
+
+                <input type="checkbox" id="classic" name="style" value="Classic R&B">
+                <label for="classic">Classic R&B</label>
+
+                <input type="checkbox" id="funk" name="style" value="Funk R&B">
+                <label for="funk">Funk R&B</label><br><br>
+
+                <label for="sample">Upload Your Cover Song (Optional):</label>
+                <input type="file" id="sample" name="sample" accept="audio/*"><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Account Setup</legend>
+
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" placeholder="Choose a username" required minlength="5"><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" placeholder="Create a strong password" required minlength="8"><br><br>
+
+                <label for="confirm-password">Confirm Password:</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Re-enter your password" required minlength="8"><br><br>
+
+                <label for="member-id">Member ID:</label>
+                <input type="text" id="member-id" name="member-id" value="SOULVIBE-2025" readonly><br><br>
+            </fieldset>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>2025 SoulVibe R&B Band</p>
+</footer>
+
+</body>
+</html>
